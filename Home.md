@@ -1,6 +1,6 @@
 # Coding Avenue PHP Proof Library
 
-A PHP Proof Library that can parse, analyze, and evaluate a given php file. It aims to help PHP course authors of CA School on validating user's answers.
+A PHP Proof Library that can parse, analyze, and evaluate a given php file. It aims to help PHP course authors of CA School on validating user's answers. Having said that, this library is ideally used inside your PHPUnit tests.
 
 ## PHP Proof Library has 3 main components
 
