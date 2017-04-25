@@ -14,6 +14,7 @@ A PHP Proof Library that can parse, analyze, and evaluate a given php file. It a
 
 Before we dig deeper into this library, let's try to identify some terms and it's meaning that is use in this wiki.
 
+ - **code file** - This is the file where this library will look as the code input. Meaning the php file that will be parsed, analyze and evaluated.
  - **proof file** - A proof file is a PHPUnit test that uses this library.
  - **Test Answers** - A Test answer is a php file that would be use as an answer to your course question. This term is primarily use for local testing and setting up the environment.
 
