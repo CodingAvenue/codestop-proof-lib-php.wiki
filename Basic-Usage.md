@@ -8,7 +8,9 @@ use CodingAvenue\Proof\Code;
 $code = new Code();
 ```
 
-With this code, you now have the full arsenal of the library on your PHPUnit test. The `Code` class looks at your PHP File that you [configure](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Configuration-for-local-testing) on your `proof.json` file.
+With this code, you now have the full arsenal of the library on your PHPUnit test. The `Code` class looks at your PHP File that you [configure](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Configuration-for-local-testing) on your `proof.json` file. 
+
+The constructor will throw an error if the file cannot be found. So make sure you setup your settings properly.
 
 ## Methods
 
