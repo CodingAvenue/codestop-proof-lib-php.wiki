@@ -1,3 +1,4 @@
  - [Home](https://github.com/CodingAvenue/ca-school-proof-library/wiki)
  - [Installation](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Installation)
  - [Configuration](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Configuration-for-local-testing)
+ - [Basic Usage](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Basic-Usage)
