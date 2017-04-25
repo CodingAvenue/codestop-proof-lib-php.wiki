@@ -3,3 +3,4 @@
  - [Configuration](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Configuration-for-local-testing)
  - [Basic Usage](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Basic-Usage)
  - [Analyzer](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Analyzer)
+ - [Evaluator](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Evaluator)
