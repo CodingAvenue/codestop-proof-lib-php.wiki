@@ -19,7 +19,7 @@ $result = $evaluator->evaluate();
 
 `evaluate()` accepts an optional parameter `$code` which is an additional string of code that will be appended to the actual code. This is useful if you wanted to check if a given function actually gives you the desired result.
 
-Given the following code, note that for the purpose of this WIKI the code is very simple
+Given the following code
 
 ```php
 function add($firstNumber, $secondNumber)
@@ -28,7 +28,7 @@ function add($firstNumber, $secondNumber)
 }
 ```
 
-It's very hard for us to prove that the `add()` function will actually add the two numbers. Unless we actually test it by calling the `add()` function itself. This is where the optional line of code can come in handy.
+Evaluating it as is won't give us a result that we could use. The best way to evaluate it is to actually call the `add()` function itself. This is where the optional line of code can come in handy.
 
 ```php
 use CodingAvenue\Proof\Code;
@@ -47,4 +47,4 @@ array(
 )
 ```
 
-As you can see, you can now prove that the `add()` function is adding the two parameters.
+which is more useful to us since now we can validate that the `add()` function is behaving correctly.
