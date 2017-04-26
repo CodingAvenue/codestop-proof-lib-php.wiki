@@ -1,6 +1,4 @@
-# Operators
-
-## Assignment Operator
+# Assignment Operator
 
 To find the assignment operator node
 ```php
