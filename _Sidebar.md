@@ -8,4 +8,4 @@
    - [Operators](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Operators)
    - [Constructs](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Constructs)
    - [Built-Ins](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Built-ins)
-   - [User Defined Functions](https://github.com/CodingAvenue/ca-school-proof-library/wiki/https://github.com/CodingAvenue/ca-school-proof-library/wiki/User-Defined-Functions)
+   - [User Defined Functions](/https://github.com/CodingAvenue/ca-school-proof-library/wiki/User-Defined-Functions)
