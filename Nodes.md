@@ -30,3 +30,15 @@ $assignmentNodes = $nodes->find('function[name="add"]')->find('operator[name="as
 ```
 
 PHP has a lot of built-in functions, language constructs , operators. Each of those will be discussed on it's own page so it will be easier to look at them in the future. Check the sub list on the right to know more on how you can find them on the `Nodes` class.
+
+## `Code` class `find` method
+
+The `Code` class also has a find method which is just a shortcut of calling `getNodes()` and the `find()` method of the `Nodes` class.
+
+```php
+$code = new Code();
+
+$nodes = $code->find('construct[name="echo"]');
+```
+
+`$nodes` will then be a `Nodes` class with the echo nodes on it.
