@@ -9,3 +9,4 @@
    - [Constructs](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Constructs)
    - [Built-Ins](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Built-ins)
    - [User Defined Functions](https://github.com/CodingAvenue/ca-school-proof-library/wiki/User-Defined-Functions)
+   - [Variables](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Variables)
