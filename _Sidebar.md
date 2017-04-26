@@ -4,3 +4,4 @@
  - [Basic Usage](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Basic-Usage)
  - [Analyzer](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Analyzer)
  - [Evaluator](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Evaluator)
+ - [Nodes](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Nodes)
