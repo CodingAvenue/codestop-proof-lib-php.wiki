@@ -1,4 +1,8 @@
-# Assignment Operator
+# Operators
+
+Check the [PHP Manual](http://php.net/manual/en/language.operators.php) page for the list of operators.
+
+## Assignment Operator
 
 To find the assignment operator node
 ```php
