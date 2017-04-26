@@ -25,3 +25,4 @@ $assignment = $node->find('operator[name="assignment", variable="last"]');
 
 Since `$assignment` is also an instance of the `Nodes` class, you can call the `text()` method to get the literal string of the assignment. In this case the returned value is a `Last Name` string.
 
+
