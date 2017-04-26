@@ -10,4 +10,4 @@
    - [Built-Ins](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Built-ins)
    - [User Defined Functions](https://github.com/CodingAvenue/ca-school-proof-library/wiki/User-Defined-Functions)
    - [Variables](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Variables)
-   - [Variables](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Encapsed-String)
+   - [Encapsed String](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Encapsed-String)
