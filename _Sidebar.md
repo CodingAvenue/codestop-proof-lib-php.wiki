@@ -6,6 +6,5 @@
  - [Evaluator](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Evaluator)
  - [Nodes](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Nodes)
    - [Operators](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Operators)
-      - [Assignment](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Assignment)
    - [Constructs](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Constructs)
    - [Built-Ins](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Built-ins)
