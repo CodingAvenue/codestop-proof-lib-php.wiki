@@ -2,6 +2,8 @@
 
 Check the [PHP Manual](http://php.net/manual/en/language.operators.php) page for the list of operators.
 
+An operator search requires a `name` attribute, which is the name of the operator you are trying to find. Additional attribute may be included on some operators to refine the search.
+
 ## Assignment Operator
 
 To find the assignment operator node
@@ -64,3 +66,25 @@ $assignConcat = $nodes->find('operator[name="assign-concat", variable="bar"]');
 ```
 
 `$assignConcat` will then be a `Nodes` instance of the assignment concatenation operator that uses the `$bar` variable.
+
+### Arithmetic Operators
+
+To find an arithmetic operatr nodes just add the operator name on the name attr.
+
+Given the php code below
+
+```php
+$add = 1 + 1;
+$sub = 2 - 1;
+$mul = 1 * 3;
+$div = 2 * 2;
+$mod = 4 % 2;
+$pow = 4 ** 2;
+```
+
+ - Finding the additional operator is by doing `$nodes->find('operator[name="addition"]');`
+ - Finding the subtraction operator is by doing `$nodes->find('operator[name="subtraction"]');`
+ - Finding the multiplication operator is by doing `$nodes->find('operator[name="multiplication"]');`
+ - Finding the division operator is by doing `$nodes->find('operator[name="division"]');`
+ - Finding the modulo operator is by doing `$nodes->find('operator[name="modulo"]');`
+ - Finding the exponential operator is by doing `$nodes->find('operator[name="pow"]');`
