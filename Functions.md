@@ -1,4 +1,6 @@
-# User Defined Functions
+# Functions
+
+## Finding User Defined Functions
 
 Given the following php code
 ```php
@@ -22,3 +24,7 @@ $returnNodes = $functionNodes->find('construct[name="return"]');
 ```
 
 `$returnNodes` will then be a `Nodes` class with the return statement node.
+
+## Finding function calls
+
+TODO
