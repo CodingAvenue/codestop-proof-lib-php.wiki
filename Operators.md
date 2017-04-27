@@ -54,7 +54,13 @@ $assignConcat = $nodes->find('operator[name="assign-concat"]');
 `$assignConcat` will be a `Nodes` instance of the assignment concatenation operator. You could also find assignment concatenation operator that is assigned to a particular variable. You only need to add additional attribute on the operator selector.
 
 ```php
-$assignConcat = $nodes->find('operator[name="assign-concat", variable="name"]');
+// Given the following code
+$foo = "foo";
+$bar = "bar";
+$foo .= " baz";
+$bar .= " baz";
+
+$assignConcat = $nodes->find('operator[name="assign-concat", variable="bar"]');
 ```
 
-`$assognConcat` will then be a `Nodes instance of the assignment concatenation operator that uses the `$name` variable.
+`$assignConcat` will then be a `Nodes` instance of the assignment concatenation operator that uses the `$bar` variable.
