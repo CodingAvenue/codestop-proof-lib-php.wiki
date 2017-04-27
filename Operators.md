@@ -25,4 +25,36 @@ $assignment = $node->find('operator[name="assignment", variable="last"]');
 
 Since `$assignment` is also an instance of the `Nodes` class, you can call the `text()` method to get the literal string of the assignment. In this case the returned value is a `Last Name` string.
 
+## String Operators
 
+### Concatenation operator
+
+To find string concatenation nodes
+```php
+// Given the following code
+$name = "Foo " . "Bar";
+
+// $nodes is an instance of the Nodes class
+$concatNode = $nodes->find('operator[name="concat"]');
+```
+`$concatNode` will be a `Nodes` instance of the concatenation of `Foo ` and `Bar` strings. Calling `text()` method on the `$concatNode` will result to `Foo Bar` string.
+
+### Assignment Concatenation operator
+
+To find assignment concatenation operator
+```php
+// Given the following code
+$name = "Foo ";
+$name .= "bar";
+
+// $nodes is an instance of the Nodes class
+$assignConcat = $nodes->find('operator[name="assign-concat"]');
+```
+
+`$assignConcat` will be a `Nodes` instance of the assignment concatenation operator. You could also find assignment concatenation operator that is assigned to a particular variable. You only need to add additional attribute on the operator selector.
+
+```php
+$assignConcat = $nodes->find('operator[name="assign-concat", variable="name"]');
+```
+
+`$assognConcat` will then be a `Nodes instance of the assignment concatenation operator that uses the `$name` variable.
