@@ -80,11 +80,25 @@ $mul = 1 * 3;
 $div = 2 * 2;
 $mod = 4 % 2;
 $pow = 4 ** 2;
-```
 
- - Finding the additional operator is by doing `$nodes->find('operator[name="addition"]');`
- - Finding the subtraction operator is by doing `$nodes->find('operator[name="subtraction"]');`
- - Finding the multiplication operator is by doing `$nodes->find('operator[name="multiplication"]');`
- - Finding the division operator is by doing `$nodes->find('operator[name="division"]');`
- - Finding the modulo operator is by doing `$nodes->find('operator[name="modulo"]');`
- - Finding the exponential operator is by doing `$nodes->find('operator[name="pow"]');`
+// Finding the additional operator
+$nodes->find('operator[name="addition"]');
+
+// Finding the additional operator
+$nodes->find('operator[name="addition"]');
+
+// Finding the subtraction operator
+$nodes->find('operator[name="subtraction"]');
+
+// Finding the multiplication operator
+$nodes->find('operator[name="multiplication"]');
+
+// Finding the division operator
+$nodes->find('operator[name="division"]');
+
+// Finding the modulo operator
+$nodes->find('operator[name="modulo"]');
+
+// Finding the exponential operator
+$nodes->find('operator[name="pow"]');
+```
