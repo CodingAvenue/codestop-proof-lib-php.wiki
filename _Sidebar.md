@@ -7,6 +7,6 @@
  - [Nodes](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Nodes)
    - [Operators](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Operators)
    - [Constructs](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Constructs)
-   - [User Defined Functions](https://github.com/CodingAvenue/ca-school-proof-library/wiki/User-Defined-Functions)
+   - [Functions](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Functions)
    - [Variables](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Variables)
    - [Encapsed String](https://github.com/CodingAvenue/ca-school-proof-library/wiki/Encapsed-String)
