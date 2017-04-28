@@ -23,6 +23,14 @@ A bit of a warning, since variables can appear on almost every part of the code,
 
 Function and method parameter variables are not included on the results. This is primarily because, functions and methods parameters are represented as a `Param` instance of the PHP Parser and not as a `Variable`. So they won't be seen when we traverse for variables.
 
+```php
+function joinMe($string1, $string2)
+{
+   return $string1 . $string2;
+}
+```
+
+On the code above, finding for variable `$string1` would only give you the variable node inside the function body. The parameters on the function won't be included on the result.
 ## Variable Interpolation
 
 Given the following code
