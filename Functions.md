@@ -27,4 +27,19 @@ $returnNodes = $functionNodes->find('construct[name="return"]');
 
 ## Finding function calls
 
-TODO
+```php
+function display($string)
+{
+  echo "$string\n";
+}
+
+display("Hi There");
+```
+
+Given the php code above to get the function call node, you will do
+
+```php
+$funcCallNodes = $nodes->find('call[name="display"]');
+```
+
+`$funccallNodes` will be an instance of `Nodes` class for the node that represent the `display("Hi There");` line.
