@@ -67,7 +67,7 @@ $assignConcat = $nodes->find('operator[name="assign-concat", variable="bar"]');
 
 `$assignConcat` will then be a `Nodes` instance of the assignment concatenation operator that uses the `$bar` variable.
 
-### Arithmetic Operators
+## Arithmetic Operators
 
 To find an arithmetic operatr nodes just add the operator name on the name attr.
 
