@@ -69,9 +69,7 @@ $assignConcat = $nodes->find('operator[name="assign-concat", variable="bar"]');
 
 ## Arithmetic Operators
 
-To find an arithmetic operatr nodes just add the operator name on the name attr.
-
-Given the php code below
+To find an arithmetic operator nodes just add the operator name on the name attr.
 
 ```php
 $add = 1 + 1;
@@ -102,3 +100,48 @@ $nodes->find('operator[name="modulo"]');
 // Finding the exponential operator
 $nodes->find('operator[name="pow"]');
 ```
+
+## Comparison Operators
+
+Like the arithmetic operator searching, to find a comparison operator node, just add the operator name on the name attr.
+
+```php
+$less = $a < $b;
+$greater = $a > $b;
+$lessEqual = $a <= $b;
+$greaterEqual = $a >= $b;
+$equal = $a == $b;
+$identical = $a === $b;
+$notEqual = $ != $b;
+$notEqual = $a <> $b;
+$notIdentical = $a !== $b;
+$spaceship = $a <=> $b;
+
+// Finding less than comparison operator
+$nodes->find('operator[name="less"]');
+
+// Finding greater than comparison operator
+$nodes->find('operator[name="greater"]');
+
+// Finding less than or equal comparison operator
+$nodes->find('operator[name="less-equal"]');
+
+// Finding greater than or equal comparison operator
+$nodes->find('operator[name="greater-equal"]');
+
+// Finding equal comparison operator
+$nodes->find('operator[name="equal"]');
+
+// Finding identical comparison operator
+$nodes->find('operator[name="identical"]');
+
+// Finding not equal comparison operator
+$nodes->find('operator[name="not-equal"]');
+
+// Finding not identical comparison operator
+$nodes->find('operator[name="not-identical"]');
+
+// Finding spaceship comparison operator
+$nodes->find('operator[name="spaceship"]');
+```
+
