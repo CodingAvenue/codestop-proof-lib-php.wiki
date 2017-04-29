@@ -19,3 +19,11 @@ $stringNodes = $node->find('datatype[name="string", value="Hi There"]');
 Calling `text()` on the `$stringNodes` will give you the "Hi There" text.
 
 In the future, we would support regexp on the value attr to make the searching more flexible.
+
+Strings in php can be specified in 4 ways, `single quoted`, `double quoted`, `heredoc syntax`, and `nowdoc syntax`. If you want to specifically find a string literal that is `single quoted`, simply add a `type="single"` attribute.
+
+```php
+$stringNodes = $node->find('datatype[name="string", value="Hi There", type="single"]');
+```
+
+`$stringNodes` will be an empty nodes since all of the strings where using `double quoted` strings. To get the `double quoted` pass `double` to the type attribute. `heredoc` and `nowdoc` will also be the value of the type attribute if you wish to find a string constructed using the `heredoc syntax` or `nowdoc syntax` respectively
