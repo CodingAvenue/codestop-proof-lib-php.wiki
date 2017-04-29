@@ -27,3 +27,24 @@ $stringNodes = $node->find('datatype[name="string", value="Hi There", type="sing
 ```
 
 `$stringNodes` will be an empty nodes since all of the strings where using `double quoted` strings. To get the `double quoted` pass `double` to the type attribute. `heredoc` and `nowdoc` will also be the value of the type attribute if you wish to find a string constructed using the `heredoc syntax` or `nowdoc syntax` respectively
+
+## Arrays
+
+Given the following code
+
+```php
+$nameArray = array('foo', 'bar', 'baz');
+echo $nameArray[2]; // Display 'baz'
+```
+To find the array construction node
+
+```php
+$arrayNodes = $nodes->find('datatype[name="array"]');
+```
+`$arrayNodes` will be a `Nodes` class instance of the `array('foo', 'bar', 'baz')` node. To get array key/index fetching like on the echo statement
+
+```php
+$arrayFetchNodes = $nodes->find('arrayfetch');
+```
+
+`$arrayFetchNodes` will be a `Nodes` class instance of the array fetch. You can add an attribute `variable` to `arrayfetch` to return only array fetch nodes of a particular variable, e.g. `$nodes->find('arrayfetch[variable="arrayNodes"]')`
