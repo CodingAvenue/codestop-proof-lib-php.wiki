@@ -41,10 +41,12 @@ To find the array construction node
 ```php
 $arrayNodes = $nodes->find('datatype[name="array"]');
 ```
-`$arrayNodes` will be a `Nodes` class instance of the `array('foo', 'bar', 'baz')` node. To get array key/index fetching like on the echo statement
+`$arrayNodes` will be a `Nodes` class instance of the `array('foo', 'bar', 'baz')` node.
+
+To get array key/index fetching like on the echo statement
 
 ```php
-$arrayFetchNodes = $nodes->find('arrayfetch');
+$arrayFetchNodes = $nodes->find('datatype[name="arrayfetch"]');
 ```
 
-`$arrayFetchNodes` will be a `Nodes` class instance of the array fetch. You can add an attribute `variable` to `arrayfetch` to return only array fetch nodes of a particular variable, e.g. `$nodes->find('arrayfetch[variable="arrayNodes"]')`
+`$arrayFetchNodes` will be a `Nodes` class instance of the array fetch. You can add an attribute `variable` to `arrayfetch` to return only array fetch nodes of a particular variable, e.g. `$nodes->find('datatype[name="arrayfetch", variable="nameArray"]')`
