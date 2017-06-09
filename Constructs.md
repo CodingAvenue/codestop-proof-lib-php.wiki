@@ -67,7 +67,7 @@ else {
 
 if we do `$nodes->find('construct[name="if"]');` then the returned nodes will include the `elseif` and the `else` nodes.
 
-If you want to find only an `if` construct without and `elseif` or `else`. Pass additional attribute to the construct. `$nodes->find('construct[name="if", hasElseIfs => "false", hasElse => "false"]')`. The returned nodes will then be empty if the php code is like the one above. Set the values to true if you want to filter results that has `elseif` or `else` statements.
+If you want to find only an `if` construct without and `elseif` or `else`. Pass additional attribute to the construct. `$nodes->find('construct[name="if", hasElseIfs = "false", hasElse = "false"]')`. The returned nodes will then be empty if the php code is like the one above. Set the values to true if you want to filter results that has `elseif` or `else` statements.
 
 Note that the `true` and `false` value are string and must be quoted.
 
