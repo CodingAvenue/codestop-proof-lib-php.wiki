@@ -27,6 +27,33 @@ $assignment = $node->find('operator[name="assignment", variable="last"]');
 
 Since `$assignment` is also an instance of the `Nodes` class, you can call the `text()` method to get the literal string of the assignment. In this case the returned value is a `Last Name` string.
 
+## Increment Operators
+
+To find an increment operator node
+
+```php
+// Given the following code
+
+$var = 1;
+$var++;
+++$var;
+
+$increment = $node->find('operator[name="increment"]');
+```
+`$increment` will be a `Nodes` instance with two nodes on it, since the increment operator was used twice. To only find a `post` or `pre` increment operator, pass a `type` attribute on the selector:
+
+```php
+$node->find('operator[name="increment", type="post"]');
+```
+
+This will return a single node which is only the post increment node. Pass `pre` on the `type` value to get the pre increment node.
+
+You can filter the result more by specifying the variable name that was used on the operator `$node->find('operator[name="increment", variable="var"]')`. This will return only increment operator used on a `var` variable.
+
+## Decrement Operators
+
+Finding the `decrement` operator is the same with the `increment` operator, only change the operator name from `increment` to `decrement`. 
+
 ## String Operators
 
 ### Concatenation operator
