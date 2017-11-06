@@ -115,6 +115,10 @@ Finding the default case on a switch statement can also be found using `$nodes->
 
 `break` construct can be searched by doing `$nodes->find('construct[name="break"]');`. Additional attribute `hasArgs` can be passed to further filter the result. Setting it to `true` will only return `break` statements that has arguments on it, like `break 2`. `false` value will return `break` statements with no args on it.
 
+### continue Construct
+
+`continue` construct can be searched by doing `$nodes->find('construct[name="continue"]');`. This will return all nodes with `continue` construct.
+
 ### while Construct
 
 The `while` construct can be searched by doing `$nodes->find('construct[name="while"]');`. This will return all `while` loop statements.
