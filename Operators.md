@@ -171,4 +171,31 @@ $nodes->find('operator[name="not-identical"]');
 // Finding spaceship comparison operator
 $nodes->find('operator[name="spaceship"]');
 ```
+## Logical Operators
 
+```php
+$booleanAnd = $a && $b;
+$booleanOr = $a || $b;
+$booleanNot = !$a;
+$logicalAnd = $a and $b;
+$logicalOr = $a or $b;
+$logicalXor = $a xor $b;
+
+// Finding the && operator
+$nodes->find('operator[name="bool-and"]');
+
+// Finding the || operator
+$nodes->find('operator[name="bool-or"]');
+
+// Finding the ! operator
+$nodes->find('operator[name="bool-not"]');
+
+// Finding the and operator
+$nodes->find('operator[name="logical-and"]');
+
+// Finding the or operator
+$nodes->find('operator[name="logical-or"]');
+
+// Finding the xor operator
+$nodes->find('operator[name="logical-xor"]');
+```
