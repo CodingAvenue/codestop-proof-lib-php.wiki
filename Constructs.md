@@ -130,3 +130,7 @@ Like the `while` construct, finding the `do-while` construct is by doing, `$node
 ### for Construct
 
 The `for` construct can be searched by doing, `$nodes->find('construct[name="for"]');`. This will return all `for` loop statements.
+
+### foreach Construct
+
+The `foreach` construct can be search by doing `$nodes->find('construct[name="foreach"]');` This will return all `foreach` loop statements.
