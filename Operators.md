@@ -128,6 +128,37 @@ $nodes->find('operator[name="modulo"]');
 $nodes->find('operator[name="pow"]');
 ```
 
+## Arithmetic Assignment Operators
+
+Like the arithmetic operators, but prepend the operator name with `assign-` on it.
+
+```php
+$add += 1;
+$sub -= 1;
+$div /= 1;
+$mul *= 1;
+$mod %= 1;
+$pow **= 1;
+
+// Finding the addition assignment operator
+$nodes->find('operator[name="assign-addition"]');
+
+// Finding the subtraction assignment operator
+$nodes->find('operator[name="assign-subtraction"]');
+
+// Finding the multiplication assignment operator
+$nodes->find('operator[name="assign-multiplication"]');
+
+// Finding the division assignment operator
+$nodes->find('operator[name="assign-multiplication"]');
+
+// Finding the modulo assignment operator
+$nodes->find('operator[name="assign-modulo"]');
+
+// Finding the exponential assignment operator
+$nodes->find('operator[name="assign-pow"]');
+```
+
 ## Comparison Operators
 
 Like the arithmetic operator searching, to find a comparison operator node, just add the operator name on the name attr.
