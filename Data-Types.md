@@ -43,6 +43,8 @@ $arrayNodes = $nodes->find('datatype[name="array"]');
 ```
 `$arrayNodes` will be a `Nodes` class instance of the `array('foo', 'bar', 'baz')` node.
 
+If you wish to explicitly want to return associative/indexed array nodes pass an addition `type` attribute on the search `$nodes->find('datatype[name="array", type="associative"]');` will return all associative array nodes. Pass `indexed` if you wish to return all indexed arrays.
+
 To get array key/index fetching like on the echo statement
 
 ```php
