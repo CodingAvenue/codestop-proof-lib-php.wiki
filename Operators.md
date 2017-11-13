@@ -27,6 +27,10 @@ $assignment = $node->find('operator[name="assignment", variable="last"]');
 
 Since `$assignment` is also an instance of the `Nodes` class, you can call the `text()` method to get the literal string of the assignment. In this case the returned value is a `Last Name` string.
 
+## Assignment Ref Operator
+
+To get an assignment nodes that is using the reference syntax use the `assign-ref` operator name. E.g. `$nodes->find('operator[name="assign-ref"]');`. You can all pass an additional `variable` attribute which will filter the result to that variable. Another attribute can be pass `variable-ref` which will be use to filter which variable it is referencing to.
+
 ## Increment Operators
 
 To find an increment operator node
