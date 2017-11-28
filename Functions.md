@@ -25,6 +25,10 @@ $returnNodes = $functionNodes->find('construct[name="return"]');
 
 `$returnNodes` will then be a `Nodes` class with the return statement node.
 
+## Finding function parameters if passed by reference
+
+To check if a given function parameters is expecting a reference just add `paramsByRefs` attribute with a comma separated values of parameters name that you expect to be a reference. E.g. `$funcNode = $nodes->find('function[name="foo", paramsByRefs="param1, param2"]');`  
+
 ## Finding function calls
 
 ```php
